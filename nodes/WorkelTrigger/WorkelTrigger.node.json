@@ -1,0 +1,18 @@
+{
+	"node": "@workel/n8n-nodes-workel.workelTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/WorkelCEO/n8n-nodes-workel?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/WorkelCEO/n8n-nodes-workel?tab=readme-ov-file"
+			}
+		]
+	}
+}

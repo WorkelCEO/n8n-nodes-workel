@@ -1,0 +1,63 @@
+{
+	"name": "@workel/n8n-nodes-workel",
+	"version": "0.1.0",
+	"description": "n8n nodes for Workel: manage tasks, comments, attachments, calendar events and time tracking, and trigger workflows on task and time changes.",
+	"license": "MIT",
+	"homepage": "https://github.com/WorkelCEO/n8n-nodes-workel#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"workel",
+		"project-management",
+		"tasks",
+		"time-tracking"
+	],
+	"author": {
+		"name": "Workel",
+		"email": "131218974+WorkelCEO@users.noreply.github.com",
+		"url": "https://workel.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/WorkelCEO/n8n-nodes-workel.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/WorkelApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Workel/Workel.node.js",
+			"dist/nodes/WorkelTrigger/WorkelTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"bugs": {
+		"url": "https://github.com/WorkelCEO/n8n-nodes-workel/issues"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
